@@ -31,6 +31,12 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |2.08| As an author, I want to post posts to my “stream”. | |
 
 ## Authentication & Access
+| **ID** | **Description** | **Status** | 
+| :-------------: | ------------- | ------------- |
+|3.01| As an author, I want a consistent identity per server. | |
+|3.02| As an author, I want to be able to use my web-browser to manage my profile. | |
+|3.03| As an author, I want to be able to use my web-browser to manage/author my posts. | |
+|3.04| As an author, my server will know about my friends. | |
 
 ## Friends & Followers
 
