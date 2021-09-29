@@ -1,7 +1,7 @@
 # Author
 As an author, there are user stories for **Posts**, **Content Sharing**, **Authentication & Access**, and **Friends & Followers**.
 ## Posts
-| **US ID** | **Description** | **Status** | 
+| **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
 |1.01| As an author I want to make public posts. | |
 |1.02| As an author I want to edit public posts. | |
@@ -19,6 +19,16 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |1.14| As an author, I want to like posts that I can access. | |
 
 ## Content Sharing
+| **ID** | **Description** | **Status** | 
+| :-------------: | ------------- | ------------- |
+|2.01| As an author, I can share other author’s public posts. | |
+|2.02| As an author, I can re-share other author’s friend posts to my friends. | |
+|2.03| As an author, I want to feel safe about sharing images and posts with my friends – images shared to friends should only be visible to friends. [public images are public]. | |
+|2.04| As an author, when someone sends me a friends only-post I want to see the likes. | |
+|2.05| As an author, comments on friend posts are private only to me the original author. | |
+|2.06| As an author I should be able to browse the public posts of everyone. | |
+|2.07| As an author, I want to pull in my GitHub activity to my “stream”. | |
+|2.08| As an author, I want to post posts to my “stream”. | |
 
 ## Authentication & Access
 
