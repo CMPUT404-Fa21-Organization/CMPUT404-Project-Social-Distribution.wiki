@@ -1,6 +1,6 @@
 # Author
 As an author, there are user stories for **Posts**, **Content Sharing**, **Authentication & Access**, and **Friends & Followers**.
-## Posts
+### Posts
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
 |1.01| As an author I want to make public posts. | |
@@ -18,7 +18,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |1.13| As an author, I want to comment on posts that I can access. | |
 |1.14| As an author, I want to like posts that I can access. | |
 
-## Content Sharing
+### Content Sharing
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
 |2.01| As an author, I can share other author’s public posts. | |
@@ -30,7 +30,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |2.07| As an author, I want to pull in my GitHub activity to my “stream”. | |
 |2.08| As an author, I want to post posts to my “stream”. | |
 
-## Authentication & Access
+### Authentication & Access
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
 |3.01| As an author, I want a consistent identity per server. | |
@@ -38,7 +38,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |3.03| As an author, I want to be able to use my web-browser to manage/author my posts. | |
 |3.04| As an author, my server will know about my friends. | |
 
-## Friends & Followers
+### Friends & Followers
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
 |4.01| As an author, I want to befriend local authors. | |
@@ -48,6 +48,19 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |4.05| As an author, I want to know if I have friend requests. | |
 
 # Server Admin
-
+| **ID** | **Description** | **Status** | 
+| :-------------: | ------------- | ------------- |
+|5.01| As a server admin, images can be hosted on my server. | |
+|5.02| As a server admin, I want to host multiple authors on my server. | |
+|5.03| As a server admin, I want to share public images with users on other servers. | |
+|5.04| As a server admin, I want to be able add, modify, and remove authors. | |
+|5.05| As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server. | |
+|5.06| As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | |
+|5.07| As a server admin, I want a restful interface for most operations. | |
+|5.08| As a server admin, I want to be able to add nodes to share with. | |
+|5.09| As a server admin, I want to be able to remove nodes and stop sharing with them. | |
+|5.10| As a server admin, I can limit nodes connecting to me via authentication. | |
+|5.11| As a server admin, node to node connections can be authenticated with HTTP Basic Auth. | |
+|5.12| As a server admin, I can disable the node to node interfaces for connections that are not authenticated! | |
 
 
