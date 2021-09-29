@@ -39,6 +39,13 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |3.04| As an author, my server will know about my friends. | |
 
 ## Friends & Followers
+| **ID** | **Description** | **Status** | 
+| :-------------: | ------------- | ------------- |
+|4.01| As an author, I want to befriend local authors. | |
+|4.02| As an author, I want to befriend remote authors. | |
+|4.03| As an author, I want un-befriend local and remote authors. | |
+|4.04| As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | |
+|4.05| As an author, I want to know if I have friend requests. | |
 
 # Server Admin
 
