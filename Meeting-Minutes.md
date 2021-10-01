@@ -18,6 +18,24 @@
 
 </details>
 
+<details>
+  <summary> October 1, 2021 </summary>
+<br>
 
+* _Location & Time: Google Meet, 3:00PM - 4:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_
+
+### Summary:
+* Discussed restructuring project folders such that communication betweens apps is more consistent with Django's recommended workflow
+* Looked at Author model thus far
+* Agreed upon Post model implementation as the subject for next week's meeting (Oct. 4)
+
+### Action items:
+* Finalize project structure, push changes to Github
+* Create project board
+* Finalize Author model, push to Github
+* Start looking into implementing Post model (to be addressed during Monday's meeting)
+
+</details>
 
 # TA Meetings
