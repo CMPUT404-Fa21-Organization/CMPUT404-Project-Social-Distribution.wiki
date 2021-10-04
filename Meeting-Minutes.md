@@ -38,4 +38,26 @@
 
 </details>
 
+<details>
+  <summary> October 4, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 4:00PM - 5:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_
+
+### Summary:
+* Looked at current state of Author model
+* Identified areas in Project spec that require further clarification
+* Decided on individual tasks to work on, will be addressed in next meeting (Oct. 8)
+
+### Action items:
+* Ask TAs to clarify the following:
+  * id and url fields in Author model - do these need to be identical? Alternatively, can id just contain the uuid, url will contain complete path?
+  *  US 2.07 - how are we to accomplish this? Connect to a Github API to access user's github activity?
+* Manu & Poulomi - working on frontend for Author
+* King & Belton - working on Posts model
+* Katherine - working on Author model
+
+</details>
+
 # TA Meetings
