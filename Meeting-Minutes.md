@@ -74,7 +74,7 @@
   * model is complete, with the exception of _content_ field
   * Posts save to db from admin, do not currently save to db from webpage
 * Review Inbox model
-  * still a work in progress
+  * in progress
 * Review Author model
   * model is complete, with the exception of json wrapper for authors/ api
 
