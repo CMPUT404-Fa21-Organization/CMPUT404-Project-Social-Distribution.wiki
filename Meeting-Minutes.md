@@ -68,14 +68,14 @@
 * _Attendance: Belton, Katherine, King, Manu, Poulomi_
 
 ### Summary:
-* login/register/logout functionality
+* Review login/register/logout functionality
   * functionality is present, users can successfully register/login/logout
-* Post model
+* Review Post model
   * model is complete, with the exception of _content_ field
   * Posts save to db from admin, do not currently save to db from webpage
-* Inbox model
+* Review Inbox model
   * still a work in progress
-* Author model
+* Review Author model
   * model is complete, with the exception of json wrapper for authors/ api
 
 ### Action items:
