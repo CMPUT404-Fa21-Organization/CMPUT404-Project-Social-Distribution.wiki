@@ -80,7 +80,7 @@
 
 ### Action items:
 * Manu - working on Inbox model
-* Poulomi - cleaning up frontend for register/login/logout
+* Poulomi - cleaning up frontend for register/login/logout, tests for login
 * King & Belton - working on Post model
 * Katherine - working on tests for Author model
 * _Everyone: Check-in on Sunday (Oct. 11)_
