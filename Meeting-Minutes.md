@@ -60,4 +60,31 @@
 
 </details>
 
+<details>
+  <summary> October 8, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_
+
+### Summary:
+* login/register/logout functionality
+  * functionality is present, users can successfully register/login/logout
+* Post model
+  * model is complete, with the exception of _content_ field
+  * Posts save to db from admin, do not currently save to db from webpage
+* Inbox model
+  * still a work in progress
+* Author model
+  * model is complete, with the exception of json wrapper for authors/ api
+
+### Action items:
+* Manu - working on Inbox model
+* Poulomi - cleaning up frontend for register/login/logout
+* King & Belton - working on Post model
+* Katherine - working on tests for Author model
+* _Everyone: Check-in on Sunday (Oct. 11)_
+
+</details>
+
 # TA Meetings
