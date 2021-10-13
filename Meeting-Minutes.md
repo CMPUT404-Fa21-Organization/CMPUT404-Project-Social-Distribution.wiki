@@ -98,7 +98,7 @@
 * Discuss progress since last meetings
 
 ### Action items:
-* Push temporary working models of Post/Inbox
+* Push temporary working models of Post/Inbox to dev
 * Reconvene once dev has the latest working models
 * Decide on which user stories we would like to have done before P1 deadline
 
