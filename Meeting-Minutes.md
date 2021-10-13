@@ -87,4 +87,21 @@
 
 </details>
 
+<details>
+  <summary> October 13, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_
+
+### Summary:
+* Discuss progress since last meetings
+
+### Action items:
+* Push temporary working models of Post/Inbox
+* Reconvene once dev has the latest working models
+* Decide on which user stories we would like to have done before P1 deadline
+
+</details>
+
 # TA Meetings
