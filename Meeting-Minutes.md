@@ -104,4 +104,23 @@
 
 </details>
 
+<details>
+  <summary> October 22, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_
+
+### Summary:
+* Discuss progress since last meetings
+
+### Action items:
+* Katherine: working on Followers/FriendRequest
+* Manu: working on frontend for My Stream
+* King: finalizing Post backend
+* Belton: working on Comments
+* Poulomi: workong on frontend for My Stream
+
+</details>
+
 # TA Meetings
