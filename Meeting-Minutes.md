@@ -127,7 +127,7 @@
   <summary> October 25, 2021 </summary>
 <br>
 
-* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Location & Time: Google Meet, 2:00PM - 2:15PM MST_
 * _Attendance: Belton, Katherine, King, Manu, Poulomi_ (other commitment, to be updated post meeting)
 
 ### Summary:
