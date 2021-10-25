@@ -95,7 +95,7 @@
 * _Attendance: Belton, Katherine, King, Manu, Poulomi_
 
 ### Summary:
-* Discuss progress since last meetings
+* Discuss progress since last meeting
 
 ### Action items:
 * Push temporary working models of Post/Inbox to dev
@@ -112,14 +112,37 @@
 * _Attendance: Belton, Katherine, King, Manu, Poulomi_
 
 ### Summary:
-* Discuss progress since last meetings
+* Discuss progress since last meeting
 
 ### Action items:
 * Katherine: working on Followers/FriendRequest
 * Manu: working on frontend for My Stream
 * King: finalizing Post backend
 * Belton: working on Comments
-* Poulomi: workong on frontend for My Stream
+* Poulomi: working on frontend for My Stream
+
+</details>
+
+<details>
+  <summary> October 25, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_ (other commitment, to be updated post meeting)
+
+### Summary:
+* Discuss progress since last meeting
+* Followers seems to require ManyToMany model, Manu is familiar with this so he will try it out
+* Post and Comments will be merged together shortly once Belton and King are ready
+* Dicussed soft deadline of Wednesday to push a working state of the project to main branch in preparation for Friday's due date
+* Katherine will clarify with TAs during this week's lab about next week's (Nov. 3rd) P1 Demo process
+
+### Action items:
+* Katherine: working on integrating GitHub activity into My Stream
+* Manu: working on frontend for My Stream, Followers/FriendRequest
+* King: finalizing Post backend, integrating with Comments
+* Belton: finalizing Comments backend, integrating with Post
+* Poulomi: working on Followers/FriendRequest
 
 </details>
 
