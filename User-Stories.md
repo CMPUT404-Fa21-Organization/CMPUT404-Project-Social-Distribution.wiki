@@ -3,16 +3,16 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 ### Posts
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
-|1.01| As an author I want to make public posts. | |
+|1.01| As an author I want to make public posts. | Complete |
 |1.02| As an author I want to edit public posts. | |
-|1.03| As an author, posts I create can link to images. | |
-|1.04| As an author, posts I create can be images. | |
+|1.03| As an author, posts I create can link to images. | Complete |
+|1.04| As an author, posts I create can be images. | Complete |
 |1.05| As an author, posts I create can be private to another author. | |
-|1.06| As an author, posts I create can be private to my friends. | |
-|1.07| As an author, posts I make can be in simple plain text. | |
+|1.06| As an author, posts I create can be private to my friends. | Complete |
+|1.07| As an author, posts I make can be in simple plain text. | Complete|
 |1.08| As an author, posts I make can be in CommonMark. | |
 |1.09| As an author, I want to delete my own public posts. | |
-|1.10| As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images). | |
+|1.10| As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images). | Complete |
 |1.11| As an author, other authors cannot modify my public post. | |
 |1.12| As an author, other authors cannot modify my shared to friends post. | |
 |1.13| As an author, I want to comment on posts that I can access. | |
@@ -33,10 +33,10 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 ### Authentication & Access
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
-|3.01| As an author, I want a consistent identity per server. | |
-|3.02| As an author, I want to be able to use my web-browser to manage my profile. | |
-|3.03| As an author, I want to be able to use my web-browser to manage/author my posts. | |
-|3.04| As an author, my server will know about my friends. | |
+|3.01| As an author, I want a consistent identity per server. | Complete |
+|3.02| As an author, I want to be able to use my web-browser to manage my profile. | Complete |
+|3.03| As an author, I want to be able to use my web-browser to manage/author my posts. | Complete |
+|3.04| As an author, my server will know about my friends. | Complete |
 
 ### Friends & Followers
 | **ID** | **Description** | **Status** | 
@@ -50,13 +50,13 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 # Server Admin
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
-|5.01| As a server admin, images can be hosted on my server. | |
-|5.02| As a server admin, I want to host multiple authors on my server. | |
+|5.01| As a server admin, images can be hosted on my server. | Complete |
+|5.02| As a server admin, I want to host multiple authors on my server. | Complete |
 |5.03| As a server admin, I want to share public images with users on other servers. | |
-|5.04| As a server admin, I want to be able add, modify, and remove authors. | |
+|5.04| As a server admin, I want to be able add, modify, and remove authors. | Complete |
 |5.05| As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server. | |
 |5.06| As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | |
-|5.07| As a server admin, I want a restful interface for most operations. | |
+|5.07| As a server admin, I want a restful interface for most operations. | Complete |
 |5.08| As a server admin, I want to be able to add nodes to share with. | |
 |5.09| As a server admin, I want to be able to remove nodes and stop sharing with them. | |
 |5.10| As a server admin, I can limit nodes connecting to me via authentication. | |
