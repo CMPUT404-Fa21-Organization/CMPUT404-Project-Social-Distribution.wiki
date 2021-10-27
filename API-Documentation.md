@@ -23,6 +23,6 @@ API endpoints used to handle posts on the LinkedSpace site. * indicates authenti
 * [[Get all public posts | Post API Documentation#get-all-public-posts]] : **`GET`**`/posts/` <br>
 * [[Create a post | Post API Documentation#create-a-post]] * : **`PUT`**`/author/{AUTHOR_ID}/posts/` <br>
 * [[Get all recent posts of an author | Post API Documentation#get-all-author-posts]] : **`GET`**`/author/{AUTHOR_ID}/posts/` <br>
-* [[Retrieve an author's public post | Post API Documentation#get-a-specific-author-post]] : **`GET`**`/author/{AUTHOR_ID}/posts/{POST_ID}` <br>
-* [[Update an author's post | Post API Documentation#update-an-author-post]] * : **`POST`**`/author/{AUTHOR_ID}/posts/{POST_ID}` <br>
-* [[Delete an author's post | Post API Documentation#delete-an-author-post]] * : **`DELETE`**`/author/{AUTHOR_ID}/posts/{POST_ID}`<br>
+* [[Retrieve an author's public post | Post API Documentation#get-a-specific-post]] : **`GET`**`/author/{AUTHOR_ID}/posts/{POST_ID}` <br>
+* [[Update an author's post | Post API Documentation#update-a-post]] * : **`POST`**`/author/{AUTHOR_ID}/posts/{POST_ID}` <br>
+* [[Delete an author's post | Post API Documentation#delete-a-post]] * : **`DELETE`**`/author/{AUTHOR_ID}/posts/{POST_ID}`<br>
