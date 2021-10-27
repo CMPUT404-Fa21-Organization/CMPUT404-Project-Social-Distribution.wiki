@@ -1,6 +1,52 @@
 API used to manage all aspects of author creation and authentication on LinkedSpace. It offers endpoints so users can sign up, log in and log out.
 
 ## Sign up Author
+### Endpoint
+**POST** `/register/`
+
+Create a LinkedSpace Author account.
+
+### Parameters
+| Request body parameter  | Required / optional | Description | Type |
+|:---:|---|---|---|
+|email| required | A valid email address. | String |
+|displayName| required | The user's desired display name. | String |
+|password| required | The user's desired password. | String |
+
+
+### Sample Request
+```
+curl --location --request POST "http://127.0.0.1:8000/register/" \
+  --header "Content-Type: application/json" \
+  --form "email=sample@email.com" \
+  --form "displayName=sampleuser" \
+  --form "password=samplepassword"
+```
+
+
+### Sample Response
+The following is a sample response from the `/register/` endpoint:
+
+```
+{
+    "author": {
+        "displayName": "Sample User",
+        "email": "sample@email.com",
+    },
+}
+```
+
+#### Response definitions
+The following table describes each item in the response.
+
+| Response item  | Description  | Data type |
+|:---|---|:---:|
+|Author| The Author object created. | Object |
+|{Author}/**{uid}**| A unique field identifying the user. | UUID |
+|{Author}/**displayName**| A unique display name associated with the author's account. | String |
+|{Author}/**email**| A unique email address identifying the author's account. | String |
+
+-------------------------------------
 
 ## Log in Author
 
