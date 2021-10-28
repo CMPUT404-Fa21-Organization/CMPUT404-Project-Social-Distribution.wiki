@@ -5,11 +5,11 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 | :-------------: | ------------- | ------------- |
 |1.01| As an author I want to make public posts. | Complete |
 |1.02| As an author I want to edit public posts. | |
-|1.03| As an author, posts I create can link to images. | Complete |
+|1.03| As an author, posts I create can link to images. | |
 |1.04| As an author, posts I create can be images. | Complete |
 |1.05| As an author, posts I create can be private to another author. | |
 |1.06| As an author, posts I create can be private to my friends. | Complete |
-|1.07| As an author, posts I make can be in simple plain text. | Complete|
+|1.07| As an author, posts I make can be in simple plain text. | Complete |
 |1.08| As an author, posts I make can be in CommonMark. | |
 |1.09| As an author, I want to delete my own public posts. | |
 |1.10| As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images). | Complete |
