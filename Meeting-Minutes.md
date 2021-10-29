@@ -146,4 +146,27 @@
 
 </details>
 
+<details>
+  <summary> October 27, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, Katherine, King, Manu, Poulomi_
+
+### Summary:
+* Discuss progress since last meeting
+* Merge working branches into dev
+* Merge dev into main
+* Compiled Inbox/Stream and demo related questions to ask TAs during lab 
+* Reviewed completed User Stories with current state of project
+
+### Action items:
+* Katherine: fixing Author tests, writing API documentation
+* Manu:
+* King:
+* Belton: 
+* Poulomi:
+
+</details>
+
 # TA Meetings
