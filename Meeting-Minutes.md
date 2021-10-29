@@ -162,7 +162,7 @@
 
 ### Action items:
 * Katherine: fixing Author tests, writing API documentation
-* Manu:
+* Manu: Inbox frontend, bug fixes related to part 1
 * King:
 * Belton: 
 * Poulomi:
