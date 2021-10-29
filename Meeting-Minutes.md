@@ -163,8 +163,8 @@
 ### Action items:
 * Katherine: fixing Author tests, writing API documentation
 * Manu: Inbox frontend, bug fixes related to part 1
-* King:
-* Belton: 
+* King: Merge add_post view to view and add edit/delete function of post
+* Belton: Fix Posts and Comments foreign key issue
 * Poulomi:
 
 </details>
