@@ -169,4 +169,24 @@
 
 </details>
 
+<details>
+  <summary> November 10, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 2:20PM MST_
+* _Attendance: Belton, King, Manu, Poulomi_
+
+### Summary:
+* Discuss progress since last meeting
+* Keep Progress board up to date
+
+### Action items:
+* Katherine: fixing Author tests, writing API documentation
+* Manu: Working on inbox follower
+* King: Working on editing and deleting function on manage posts
+* Belton: Fix Posts and Comments foreign key issue and continue on comments
+* Poulomi: Working on front-end bugs and Followers back-end
+
+</details>
+
 # TA Meetings
