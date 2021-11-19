@@ -2,17 +2,18 @@ API used to manage all aspects of author creation and authentication on LinkedSp
 
 ## Sign up Author
 ### Endpoint
-**POST** `/register/`
+**POST** `/api/register/`
 
 Create a LinkedSpace Author account.
 
-### Parameters
-| Request body parameter  | Required / optional | Description | Type |
+### Request Body Parameters
+| Parameter  | Required / optional | Description | Type |
 |:---:|---|---|---|
-|email| required | A valid email address. | String |
 |displayName| required | The user's desired display name. | String |
-|password| required | The user's desired password. | String |
-
+|email| required | A valid email address. | String |
+|password1| required | The user's desired password. | String |
+|password2| required | Confirmation of the user's desired password. | String |
+|github| optional | The user's GitHub username. | String |
 
 ### Sample Request
 ```
@@ -20,14 +21,14 @@ curl --location --request POST "http://127.0.0.1:8000/register/" \
   --header "Content-Type: application/x-www-form-urlencoded" \
   --form "displayName=sampleuser" \
   --form "email=sample@email.com" \
-  --form "password1=samplepassword" \
-  --form "password2=samplepassword" \
+  --form "password1=samplepwd" \
+  --form "password2=samplepwd" \
   --form "github=sampleGit"
 ```
 
 
 ### Sample Response
-The following is a sample response from the `/register/` endpoint:
+The following is a sample response from the `/api/register/` endpoint:
 
 ```
 {
