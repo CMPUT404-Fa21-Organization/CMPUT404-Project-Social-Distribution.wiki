@@ -17,10 +17,12 @@ Create a LinkedSpace Author account.
 ### Sample Request
 ```
 curl --location --request POST "http://127.0.0.1:8000/register/" \
-  --header "Content-Type: application/json" \
-  --form "email=sample@email.com" \
+  --header "Content-Type: application/x-www-form-urlencoded" \
   --form "displayName=sampleuser" \
-  --form "password=samplepassword"
+  --form "email=sample@email.com" \
+  --form "password1=samplepassword" \
+  --form "password2=samplepassword" \
+  --form "github=sampleGit"
 ```
 
 
@@ -32,6 +34,9 @@ The following is a sample response from the `/register/` endpoint:
     "author": {
         "displayName": "Sample User",
         "email": "sample@email.com",
+        "password1": "samplepwd",
+        "passw0rd2": "samplepwd",
+        "github": "sampleGit",
     },
 }
 ```
