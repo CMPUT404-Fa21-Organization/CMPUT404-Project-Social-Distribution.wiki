@@ -42,12 +42,39 @@ The following table describes each item in the response.
 | Response item  | Description  | Data type |
 |:---|---|:---:|
 |Author| The Author object created. | Object |
-|{Author}/**{uid}**| A unique field identifying the user. | UUID |
+|{Author}/**{uid}**| A unique field identifying the user. | String |
 |{Author}/**displayName**| A unique display name associated with the author's account. | String |
 |{Author}/**email**| A unique email address identifying the author's account. | String |
 
 -------------------------------------
 
 ## Log in Author
+### Endpoint
+**POST** `/login/`
+
+Log in to a LinkedSpace Author account.
+
+### Parameters
+| Request body parameter  | Required / optional | Description | Type |
+|:---:|---|---|---|
+|email| required | A valid email address. | String |
+|password| required | The user's desired password. | String |
+
+
+### Sample Request
+```
+curl --location --request POST "http://127.0.0.1:8000/login/" \
+  --header "Content-Type: application/json" \
+  --form "email=sample@email.com" \
+  --form "password=samplepassword"
+```
+
+
+### Sample Response
+The following is a sample response from the `/login/` endpoint:
+
+```
+```
+-------------------------------------
 
 ## Log out Author
