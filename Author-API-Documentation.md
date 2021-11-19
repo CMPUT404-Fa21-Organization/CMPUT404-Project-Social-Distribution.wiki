@@ -27,8 +27,6 @@ The following is a sample response from the `/api/profile/` endpoint:
 ```
 
 #### Important Response definitions/codes
-The following table describes each item in the response.
-
 `200 OK` The logged in Author's profile is returned successfully.
 
 ## Edit Author profile
