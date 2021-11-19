@@ -120,7 +120,8 @@ The following is a sample response from the `/api/posts/add_post/` endpoint:
 
 #### Important Response definitions/codes
 
-`200 OK` Returned list of all public posts successfully.
+`201 Created` Post object created successfully.
+
 ## Get all Author posts
 ## Get a specific Post
 ## Update a Post
