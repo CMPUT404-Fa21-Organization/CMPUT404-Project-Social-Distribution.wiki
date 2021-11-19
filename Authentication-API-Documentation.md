@@ -56,7 +56,7 @@ The following table describes each item in the response.
 
 ## Log in Author
 ### Endpoint
-**POST** `/login/`
+**POST** `/api/login/`
 
 Log in to a LinkedSpace Author account.
 
@@ -75,12 +75,18 @@ curl --location --request POST "http://127.0.0.1:8000/login/" \
   --form "password=samplepassword"
 ```
 
-
 ### Sample Response
-The following is a sample response from the `/login/` endpoint:
+The following is a sample response from the `/api/login/` endpoint:
 
 ```
 ```
+
+#### Important Response definitions/codes
+
+`200 OK` Log in successful.
+
+`401 Unauthorized` Invalid login credentials provided.
+
 -------------------------------------
 
 ## Log out Author
