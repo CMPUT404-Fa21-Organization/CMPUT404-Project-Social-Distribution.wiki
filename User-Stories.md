@@ -5,7 +5,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 | :-------------: | ------------- | ------------- |
 |1.01| As an author I want to make public posts. | Complete |
 |1.02| As an author I want to edit public posts. | |
-|1.03| As an author, posts I create can link to images. | |
+|1.03| As an author, posts I create can link to images. | Complete |
 |1.04| As an author, posts I create can be images. | Complete |
 |1.05| As an author, posts I create can be private to another author. | |
 |1.06| As an author, posts I create can be private to my friends. | Complete |
