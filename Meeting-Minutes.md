@@ -193,7 +193,7 @@
   <summary> November 22, 2021 </summary>
 <br>
 
-* _Location & Time: Google Meet, 2:00PM - 2:20PM MST_
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
 * _Attendance: Belton, King, Manu, Poulomi, Katherine_
 
 ### Summary:
