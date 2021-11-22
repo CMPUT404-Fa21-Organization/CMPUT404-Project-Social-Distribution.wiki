@@ -189,4 +189,23 @@
 
 </details>
 
+<details>
+  <summary> November 22, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 2:20PM MST_
+* _Attendance: Belton, King, Manu, Poulomi, Katherine_
+
+### Summary:
+* Discuss progress since last meeting
+* Update User stories progress
+
+### Action items:
+* Contact T25 for node connection
+* Contact 2nd team for node connection
+* Figure out deploying website to Heroku
+# Have contact established with other teams by Wednesday
+
+</details>
+
 # TA Meetings
