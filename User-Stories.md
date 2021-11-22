@@ -11,12 +11,12 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |1.06| As an author, posts I create can be private to my friends. | Complete |
 |1.07| As an author, posts I make can be in simple plain text. | Complete |
 |1.08| As an author, posts I make can be in CommonMark. | Complete |
-|1.09| As an author, I want to delete my own public posts. | Complete |
+|1.09| As an author, I want to delete my own public posts. | |
 |1.10| As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images). | Complete |
 |1.11| As an author, other authors cannot modify my public post. | |
 |1.12| As an author, other authors cannot modify my shared to friends post. | |
-|1.13| As an author, I want to comment on posts that I can access. | |
-|1.14| As an author, I want to like posts that I can access. | |
+|1.13| As an author, I want to comment on posts that I can access. | Complete |
+|1.14| As an author, I want to like posts that I can access. | Complete |
 
 ### Content Sharing
 | **ID** | **Description** | **Status** | 
@@ -41,11 +41,11 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 ### Friends & Followers
 | **ID** | **Description** | **Status** | 
 | :-------------: | ------------- | ------------- |
-|4.01| As an author, I want to befriend local authors. | |
+|4.01| As an author, I want to befriend local authors. | Complete |
 |4.02| As an author, I want to befriend remote authors. | |
 |4.03| As an author, I want un-befriend local and remote authors. | |
 |4.04| As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | |
-|4.05| As an author, I want to know if I have friend requests. | |
+|4.05| As an author, I want to know if I have friend requests. | Complete |
 
 # Server Admin
 | **ID** | **Description** | **Status** | 
@@ -54,7 +54,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |5.02| As a server admin, I want to host multiple authors on my server. | Complete |
 |5.03| As a server admin, I want to share public images with users on other servers. | |
 |5.04| As a server admin, I want to be able add, modify, and remove authors. | Complete |
-|5.05| As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server. | |
+|5.05| As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server. | Complete |
 |5.06| As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | |
 |5.07| As a server admin, I want a restful interface for most operations. | Complete |
 |5.08| As a server admin, I want to be able to add nodes to share with. | |
