@@ -204,7 +204,8 @@
 * Contact T25 for node connection
 * Contact 2nd team for node connection
 * Figure out deploying website to Heroku
-# Have contact established with other teams by Wednesday
+* Have contact established with other teams by Wednesday
+* Merge latest functionality into dev before Wednesday evening Demo
 
 </details>
 
