@@ -209,4 +209,27 @@
 
 </details>
 
+<details>
+  <summary> November 26, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, King, Manu, Poulomi, Katherine_
+
+### Summary:
+* Discuss progress since last meeting
+* Update User stories progress
+* Delete Posts is done, Edit is partially done
+
+### Action items:
+* Katherine: author edit profile page, tie up other loose ends before demo, API documentation, Postman tests
+* Manu: working on bug fixes for Inbox, frontend view for Posts, Comments, also AJAX
+* King: working on Posts backend
+* Belton: working on comments, collaborating with Manu for comments frontend
+* Poulomi: building out frontend for sending requests
+* Brandon: pagination for Inbox, frontend pagination for Inbox, testing
+* Everyone: pull from deploy branch when creating new branches
+
+</details>
+
 # TA Meetings
