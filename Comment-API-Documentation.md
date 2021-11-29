@@ -2,7 +2,7 @@ API used to manage all aspects of a Comments on LinkedSpace. It offers endpoints
 
 ## Get all Comments
 ### Endpoint
-** GET ** /api/posts/{POST_ID}/comments
+** GET ** '/api/posts/{POST_ID}/comments'
 
 Get all Comments of a Post on LinkedSpace.
 
@@ -79,3 +79,41 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments` endp
 #### Important Response definitions/codes
 
 `200 OK` Returned list of all public posts successfully.
+
+## Get specific comments of a Post
+### Endpoint
+** GET** '/api/posts/{POST_ID}/comments/{COMMENT_ID}`
+
+Create and submit a post on LinkedSpace.
+
+### Request Header
+| Parameter  | Required / optional | Description | Type |
+|:---:|:---:|---|---|
+|-|- |-|- |
+
+### Sample Response
+The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMMENT_ID}` endpoint:
+
+```
+{
+    "author": {
+        "displayName": "belton",
+        "github": "",
+        "host": "https://linkedspace-staging.herokuapp.com/",
+        "id": "https://linkedspace-staging.herokuapp.com/author/74af0ac637d448d0b0b85337f06afdb3",
+        "type": "author",
+        "url": "https://linkedspace-staging.herokuapp.com/author/74af0ac637d448d0b0b85337f06afdb3"
+    },
+    "content": "testing UI",
+    "contentType": "",
+    "id": "https://linkedspace-staging.herokuapp.com/author/74af0ac637d448d0b0b85337f06afdb3/posts/3a518c35946c412ca0b9563a3d1f8d8d/comments/726b8586ad384f968e39869081e8ffdf",
+    "published": "2021-11-28T23:28:35.087694Z",
+    "size": 10,
+    "type": "comment"
+}
+
+```
+
+#### Important Response definitions/codes
+
+`201 Created` Post object created successfully.
