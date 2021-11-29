@@ -30,5 +30,5 @@ API endpoints used to handle posts on the LinkedSpace site. * indicates authenti
 ## Comments API
 API endpoints used to handle posts on the LinkedSpace site. * indicates authentication is required.
 
-* [[Get all comments of a Post | Comment API Documentation#get-all-Post's-comment]] : **`GET`**`/api/posts/{POST_ID}/comments` <br>
-* [[Get specific comments of a Post | Comment API Documentation#get-all-Post's-comment]] : **`GET`**`/api/posts/{POST_ID}/comments/{COMMENT_ID}` <br>
+* [[Get all comments of a Post | Comment API Documentation#get-all-Post's-comment]] * : **`GET`**`/api/posts/{POST_ID}/comments` <br>
+* [[Get specific comments of a Post | Comment API Documentation#get-all-Post's-comment]] * : **`GET`**`/api/posts/{POST_ID}/comments/{COMMENT_ID}` <br>
