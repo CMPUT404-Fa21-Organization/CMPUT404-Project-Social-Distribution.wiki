@@ -29,7 +29,7 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
 ```
 
 #### Important Response definitions/codes
-`200 OK` The Author object is successfully.
+`200 OK` The Author object is successfully returned.
 
 `404 Not Found` The Author object does not exist.
 
