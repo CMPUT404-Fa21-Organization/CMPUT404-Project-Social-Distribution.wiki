@@ -26,3 +26,8 @@ API endpoints used to handle posts on the LinkedSpace site. * indicates authenti
 * [[Retrieve an author's public post | Post API Documentation#get-a-specific-post]] : **`GET`**`/api/author/{AUTHOR_ID}/posts/{POST_ID}` <br>
 * [[Update an author's post | Post API Documentation#update-a-post]] * : **`POST`**`/api/author/{AUTHOR_ID}/posts/{POST_ID}` <br>
 * [[Delete an author's post | Post API Documentation#delete-a-post]] * : **`DELETE`**`/api/author/{AUTHOR_ID}/posts/{POST_ID}`<br>
+
+## Comments API
+API endpoints used to handle posts on the LinkedSpace site. * indicates authentication is required.
+* [[Get all comments of a Post | Comment API Documentation#get-all-Post's-comment]] : **`GET`**`/api/posts/{POST_ID}/comments` <br>
+* [[Get specific comments of a Post | Comment API Documentation#get-all-Post's-comment]] : **`GET`**`/api/posts/{POST_ID}/comments/{COMMENT_ID}` <br>
