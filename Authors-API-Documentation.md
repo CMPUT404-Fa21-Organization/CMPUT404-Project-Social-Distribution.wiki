@@ -1,15 +1,17 @@
 API used to retrieve the list of all authors registered on the LinkedSpace server.
-## Get all Authors
+## Get all local Authors
 ### Endpoint
-**POST** `/api/authors/`
+**GET** `/api/authors/`
 
 Get all authors registered on LinkedSpace.
 
-### Request Header
-| Parameter  | Required / optional | Description | Type |
-|:---:|:---:|---|---|
-|-|- |-|- |
+### Sample (paginated) Request
+```
+http --follow --timeout 3600 GET 'http://127.0.0.1:8000/api/authors/?page=1&size=2' \
+ Authorization:'Basic c29jaWFsZGlzdHJpYnV0aW9uX3QxNDpjNDA0dDE0'
+```
 
+Note: the request can be sent without pagination.
 
 ### Sample Response
 The following is a sample response from the `/api/authors/` endpoint:
@@ -20,21 +22,20 @@ The following is a sample response from the `/api/authors/` endpoint:
     "items": [
         {
             "type": "author",
-            "id": "http://127.0.0.1:8000/author/8ec6ba681541488cab771c668d0e8c8b",
-            "host": "http://127.0.0.1:8000/",
-            "url": "http://127.0.0.1:8000/author/8ec6ba681541488cab771c668d0e8c8b",
+            "id": "https://linkedspace-staging.herokuapp.com/author/1e0fc8c363f24c67a1b3d21cc913f8e4",
+            "host": "https://linkedspace-staging.herokuapp.com/",
+            "url": "https://linkedspace-staging.herokuapp.com/author/1e0fc8c363f24c67a1b3d21cc913f8e4",
             "displayName": "Sample User",
-            "github": "http://github.com/sampleGit"
+            "github": "sampleGit"
         },
         {
             "type": "author",
-            "id": "http://127.0.0.1:8000/author/18e7c603dfcc4c1582ead2c27ae145ca",
-            "host": "http://127.0.0.1:8000/",
-            "url": "http://127.0.0.1:8000/author/18e7c603dfcc4c1582ead2c27ae145ca",
-            "displayName": "Some User",
-            "github": "http://github.com/somegithub"
-        },
-        ...
+            "id": "https://linkedspace-staging.herokuapp.com/author/7238a0b6c4504e688f6cab39738137ec",
+            "host": "https://linkedspace-staging.herokuapp.com/",
+            "url": "https://linkedspace-staging.herokuapp.com/author/7238a0b6c4504e688f6cab39738137ec",
+            "displayName": "test",
+            "github": "testgithub"
+        }
     ]
 }
 ```
