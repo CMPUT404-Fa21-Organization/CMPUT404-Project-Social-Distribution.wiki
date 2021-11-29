@@ -1,6 +1,6 @@
 API used to manage all aspects of a Comments on LinkedSpace. It offers endpoints so an author can view another author's comments for a specific post.
 
-## Get all Comments
+## Get all comments of a Post
 ### Endpoint
 ** GET ** '/api/posts/{POST_ID}/comments'
 
