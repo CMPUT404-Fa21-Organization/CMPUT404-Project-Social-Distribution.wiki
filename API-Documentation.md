@@ -1,12 +1,5 @@
 Welcome to the LinkedSpace API Documentation home page! Listed below are quick links to access the documentation to all of the API endpoints used throughout the LinkedSpace platform. 
 
-## Authentication API
-API endpoints used to handle author accounts on LinkedSpace site.
-
-* [[Create an account | Authentication API Documentation#Sign-up-Author]] : **`POST`**`/api/register/` <br>
-* [[Log in to your account | Authentication API Documentation#Log-in-Author]] : **`POST`**`/api/login/`<br>
-* [[Log out of your account | Authentication API Documentation#Log-out-Author]] : **`POST`**`/api/logout/`<br>
-
 ## Author API
 API endpoints used to handle an author's account on the LinkedSpace site.
 * [[Retrieve author profile | Author API Documentation#view-another-authors-profile]] : **`GET`**`/api/author/{AUTHOR_ID}/`<br>
