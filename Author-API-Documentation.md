@@ -24,7 +24,7 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
     "host": "https://linkedspace-staging.herokuapp.com/",
     "url": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
     "displayName": "test",
-    "github": "testgithub"
+    "github": "http://github.com/testgithub"
 }
 ```
 
@@ -34,3 +34,48 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
 `404 Not Found` The Author object does not exist.
 
 ## Edit Author profile
+### Endpoint
+**POST** `/api/author/{AUTHOR_ID}`
+
+Edit an Author's profile.
+
+### Sample Request
+```
+POST /api/author/e2dfce25ec0c4f14b5eb679681a01f5a/ HTTP/1.1
+Host: 127.0.0.1:8000
+Authorization: Basic c29jaWFsZGlzdHJpYnV0aW9uX3QxNDpjNDA0dDE0
+Content-Type: application/json
+Content-Length: 271
+
+{
+    "type": "author",
+    "id": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
+    "host": "https://linkedspace-staging.herokuapp.com/",
+    "url": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
+    "displayName": "test123",
+    "github": "http://github.com/testgithub"
+}
+
+```
+
+
+### Sample Response
+The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
+
+```
+{
+    "type": "author",
+    "id": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
+    "host": "https://linkedspace-staging.herokuapp.com/",
+    "url": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
+    "displayName": "test123",
+    "github": "http://github.com/testgithub"
+}
+```
+
+#### Important Response definitions/codes
+`200 OK` The Author object has been updated successfully.
+
+`400 Bad Request` The Author object does not exist.
+
+`401 Unauthorized` The user does not have permission to perform this action.
