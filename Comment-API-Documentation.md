@@ -114,7 +114,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 
 #### Important Response definitions/codes
 
-`201 Created` Post object created successfully.
+`200 OK` Comment object created successfully.
 
 ## POST a comment on a post
 ### Endpoint
