@@ -41,7 +41,7 @@ Edit an Author's profile.
 ### Sample Request
 ```
 POST /api/author/e2dfce25ec0c4f14b5eb679681a01f5a/ HTTP/1.1
-Host: 127.0.0.1:8000
+Host: linkedspace-staging.herokuapp.com
 Authorization: Basic c29jaWFsZGlzdHJpYnV0aW9uX3QxNDpjNDA0dDE0
 Content-Type: application/json
 Content-Length: 271
