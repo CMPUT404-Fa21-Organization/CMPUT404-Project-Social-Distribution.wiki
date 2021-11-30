@@ -24,3 +24,4 @@ API endpoints used to handle posts on the LinkedSpace site. * indicates authenti
 
 * [[Get all comments of a Post | Comment API Documentation#get-all-Post's-comment]] * : **`GET`**`/api/posts/{POST_ID}/comments` <br>
 * [[Get specific comments of a Post | Comment API Documentation#get-all-Post's-comment]] * : **`GET`**`/api/posts/{POST_ID}/comments/{COMMENT_ID}` <br>
+* [[Post a comment on a Post | Comment API Documentation#get-all-Post's-comment]] * : **`POST`**`/api/posts/{POST_ID}/comments` <br>
