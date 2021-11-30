@@ -84,8 +84,6 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments` endp
 ### Endpoint
 ** GET** '/api/posts/{POST_ID}/comments/{COMMENT_ID}`
 
-Create and submit a post on LinkedSpace.
-
 ### Request Header
 | Parameter  | Required / optional | Description | Type |
 |:---:|:---:|---|---|
@@ -117,3 +115,28 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 #### Important Response definitions/codes
 
 `201 Created` Post object created successfully.
+
+## POST a comment on a post
+### Endpoint
+** POST ** '/api/posts/{POST_ID}/comments/`
+
+### Request Body Parameters
+| Parameter  | Required / optional | Description | Type | Default |
+|:---:|---|---|---|---|
+|Post_pk| required | The POST_ID of the post that you want to comment on | String |  |
+|auth_pk| required | The AUTH_ID of the user making the comment | String |  |
+|Content Type| optional | The Post's content type. | String |  |
+|Text| optional | The comment's body content. | String |  |
+|File| optional | The uploaded file | base64 |  |
+
+### Sample Request Body
+```
+{
+    "contentType": "text/markdown",
+    "text": "sample post body content",
+    "file": "(binary)",
+}
+
+#### Important Response definitions/codes
+
+`202 Accepted` Comment object created successfully.
