@@ -3,8 +3,7 @@ Welcome to the LinkedSpace API Documentation home page! Listed below are quick l
 ## Author API
 API endpoints used to handle an author's account on the LinkedSpace site.
 * [[Retrieve author profile | Author API Documentation#view-another-authors-profile]] : **`GET`**`/api/author/{AUTHOR_ID}/`<br>
-* [[Retrieve authenticated author's profile | Author API Documentation#Retrieve-Author-profile]] : **`GET`**`/api/profile/`<br>
-* [[Edit authenticated Author profile | Author API Documentation#edit-author-profile]] : **`POST`**`/api/profile/`<br>
+* [[Edit authenticated Author profile | Author API Documentation#edit-author-profile]] : **`POST`**`/api/author/{AUTHOR_ID}/`<br>
 
 ## Authors API
 API endpoint used to list all authors registered on the LinkedSpace server.
