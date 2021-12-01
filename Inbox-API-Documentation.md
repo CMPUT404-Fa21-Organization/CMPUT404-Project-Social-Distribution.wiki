@@ -130,3 +130,30 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` end
 `404 Bad Request` The Inbox object does not exist.
 
 `401 Unauthorized` The user does not have permission to perform this action.
+
+
+## Clear the user's inbox 
+### Endpoint
+**DELETE** `/api/author/{AUTHOR_ID}/inbox/`
+
+Clear an Author's inbox.
+
+### Sample Request
+```
+http --auth socialdistribution_t14:c404t14 "https://linkedspace-staging.herokuapp.com/api/author/bcfbca48a80b410fbb09eb19f1db24c1/inbox/
+```
+
+
+### Sample Response
+The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` endpoint:
+
+```
+
+```
+
+#### Important Response definitions/codes
+`200 OK` The Inbox object is successfully cleared.
+
+`404 Not Found` The Inbox object does not exist.
+
+
