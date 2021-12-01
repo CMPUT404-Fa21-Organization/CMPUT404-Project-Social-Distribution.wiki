@@ -44,7 +44,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |4.01| As an author, I want to befriend local authors. | Complete |
 |4.02| As an author, I want to befriend remote authors. | |
 |4.03| As an author, I want un-befriend local and remote authors. | |
-|4.04| As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | |
+|4.04| As an author, When I befriend someone it follows them, only when the other authors befriends me do I count as a real friend. | Complete  |
 |4.05| As an author, I want to know if I have friend requests. | Complete |
 
 # Server Admin
@@ -60,7 +60,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |5.08| As a server admin, I want to be able to add nodes to share with. | |
 |5.09| As a server admin, I want to be able to remove nodes and stop sharing with them. | |
 |5.10| As a server admin, I can limit nodes connecting to me via authentication. | |
-|5.11| As a server admin, node to node connections can be authenticated with HTTP Basic Auth. | |
-|5.12| As a server admin, I can disable the node to node interfaces for connections that are not authenticated! | |
+|5.11| As a server admin, node to node connections can be authenticated with HTTP Basic Auth. | Complete  |
+|5.12| As a server admin, I can disable the node to node interfaces for connections that are not authenticated! | Complete |
 
 
