@@ -269,6 +269,9 @@ The following is a sample response from the `/api/posts/add_post/` endpoint:
 `401 Unauthorized` The user does not have permission to perform this action.
 
 ## Get a specific Post
-Hello
+
+
 ## Update a Post
+Update
+
 ## Delete a Post
