@@ -29,8 +29,8 @@ API endpoints used to handle posts on the LinkedSpace site. * indicates authenti
 ## Likes API
 API endpoints used to handle posts on the LinkedSpace site. * indicates authentication is required.
 * [[Get all the public things the user has liked | Like API Documentation#get-all-user-likes]] : **`GET`**`/api/author/{AUTHOR_ID}/liked/` <br>
-* [[Get all the likes from other authors on user's post | Like API Documentation#get-all-post-likes]] * : **`GET`**`/api/author/{AUTHOR_ID}/post/{POST_ID}/likes/` <br>
-* [[Get all the likes from other authors on user's comment | Like API Documentation#get-all-comment-likes]] * : **`GET`**`/api/author/{AUTHOR_ID}/post/{POST_ID}/comments/{COMMENT_ID}/likes/` <br>
+* [[Get likes from other users on user's post | Like API Documentation#get-all-post-likes]] * : **`GET`**`/api/posts/{POST_ID}/likes/` <br>
+* [[Get likes on user's comment | Like API Documentation#get-all-comment-likes]] * : **`GET`**`/api/posts/{POST_ID}/comments/{COMMENT_ID}/likes/` <br>
 
 ## Inbox API
 API endpoints used to handle posts on the LinkedSpace site. * indicates authentication is required.
