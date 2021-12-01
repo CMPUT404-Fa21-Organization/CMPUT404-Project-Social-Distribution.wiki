@@ -44,4 +44,6 @@ The following is a sample response from the `/api/authors/` endpoint:
 
 `200 OK` Returned list of all registered authors successfully.
 
+`401 Unauthorized` The user does not have permission to perform this action.
+
 ## Edit Author profile
