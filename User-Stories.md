@@ -57,9 +57,9 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |5.05| As a server admin, I want to OPTIONALLY be able allow users to sign up but require my OK to finally be on my server. | Complete |
 |5.06| As a server admin, I don’t want to do heavy setup to get the posts of my author’s friends. | |
 |5.07| As a server admin, I want a restful interface for most operations. | Complete |
-|5.08| As a server admin, I want to be able to add nodes to share with. | |
-|5.09| As a server admin, I want to be able to remove nodes and stop sharing with them. | |
-|5.10| As a server admin, I can limit nodes connecting to me via authentication. | |
+|5.08| As a server admin, I want to be able to add nodes to share with. | Complete |
+|5.09| As a server admin, I want to be able to remove nodes and stop sharing with them. | Complete |
+|5.10| As a server admin, I can limit nodes connecting to me via authentication. | Complete |
 |5.11| As a server admin, node to node connections can be authenticated with HTTP Basic Auth. | Complete  |
 |5.12| As a server admin, I can disable the node to node interfaces for connections that are not authenticated! | Complete |
 
