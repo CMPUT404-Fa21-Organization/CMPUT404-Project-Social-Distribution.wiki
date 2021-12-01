@@ -138,6 +138,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
     "text": "sample post body content",
     "file": "(binary)",
 }
+```
 
 #### Important Response definitions/codes
 
