@@ -32,6 +32,8 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
 
 `404 Not Found` The Author object does not exist.
 
+`401 Unauthorized` The user does not have permission to perform this action.
+
 ## Edit Author profile
 ### Endpoint
 **POST** `/api/author/{AUTHOR_ID}`
