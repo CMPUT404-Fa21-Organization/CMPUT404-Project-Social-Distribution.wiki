@@ -79,6 +79,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments` endp
 #### Important Response definitions/codes
 
 `200 OK` Returned list of all public posts successfully.
+`401 Unauthorized` The user does not have permission to perform this action.
 
 ## Get specific comments of a Post
 ### Endpoint
@@ -115,6 +116,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 #### Important Response definitions/codes
 
 `200 OK` Comment object created successfully.
+`401 Unauthorized` The user does not have permission to perform this action.
 
 ## POST a comment on a post
 ### Endpoint
@@ -139,4 +141,8 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 
 #### Important Response definitions/codes
 
-`202 Accepted` Comment object created successfully.
+`202 Accepted` Post object created successfully.
+
+`400 Bad Request` The post is not created.
+
+`401 Unauthorized` The user does not have permission to perform this action.
