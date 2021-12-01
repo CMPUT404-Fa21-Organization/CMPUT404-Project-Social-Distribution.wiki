@@ -69,6 +69,8 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` end
 
 `404 Not Found` The Inbox object does not exist.
 
+`401 Unauthorized` The user does not have permission to perform this action.
+
 ## Send a post, like or follow to the user's inbox
 ### Endpoint
 **POST** `/api/author/{AUTHOR_ID}/inbox/`
@@ -406,5 +408,7 @@ X-Frame-Options: DENY
 `200 OK` The Inbox object is successfully cleared.
 
 `404 Not Found` The Inbox object does not exist.
+
+`401 Unauthorized` The user does not have permission to perform this action.
 
 
