@@ -11,7 +11,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |1.06| As an author, posts I create can be private to my friends. | Complete |
 |1.07| As an author, posts I make can be in simple plain text. | Complete |
 |1.08| As an author, posts I make can be in CommonMark. | Complete |
-|1.09| As an author, I want to delete my own public posts. | |
+|1.09| As an author, I want to delete my own public posts. | Complete |
 |1.10| As an author, I want to be able to make posts that are unlisted, that are publicly shareable by URI alone (or for embedding images). | Complete |
 |1.11| As an author, other authors cannot modify my public post. | Complete |
 |1.12| As an author, other authors cannot modify my shared to friends post. | Complete |
