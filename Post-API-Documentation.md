@@ -19,29 +19,88 @@ The following is a sample response from the `/api/posts/` endpoint:
 [
     {
         "type": "post",
-        "title": "Sample Post",
-        "id": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe/posts/d3fbe640c1b04686b79cc850664314ab",
-        "source": "a",
-        "origin": "s",
-        "description": "sample post description",
-        "contentType": "markdown",
-        "content": "this is a sample post",
+        "title": "sample post",
+        "id": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da/posts/dc65dcab16b644d1a8777e7cbabaf14f/",
+        "source": "https://linkedspace-staging.herokuapp.com/",
+        "origin": "https://linkedspace-staging.herokuapp.com/",
+        "description": "postman",
+        "contentType": "text/plain",
+        "content": "sample postman post",
         "author": {
-            "id": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe",
-            "url": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe",
-            "host": "http://127.0.0.1:8000/",
+            "id": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da",
+            "url": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da",
+            "host": "https://linkedspace-staging.herokuapp.com/",
             "type": "author",
-            "github": "http://github.com/sampleGit"
+            "github": "",
+            "displayName": "admin"
         },
-        "categories": "WEB",
+        "categories": [
+            "Web",
+            "Tutorial"
+        ],
         "count": 0,
         "size": 10,
-        "comments": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe/posts/d3fbe640c1b04686b79cc850664314ab/comments",
-        "published": "2021-10-30T04:38:40.843513Z",
+        "comments": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da/posts/dc65dcab16b644d1a8777e7cbabaf14f/comments/",
+        "published": "2021-12-01T20:14:29.804134Z",
         "visibility": "PUBLIC",
         "unlisted": false
     },
-    ...
+    {
+        "type": "post",
+        "title": "SECOND sample post",
+        "id": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da/posts/54162f714f1f4d1189e96e459c8c0fd1/",
+        "source": "https://linkedspace-staging.herokuapp.com/",
+        "origin": "https://linkedspace-staging.herokuapp.com/",
+        "description": "postman",
+        "contentType": "text/plain",
+        "content": "sample postman post",
+        "author": {
+            "id": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da",
+            "url": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da",
+            "host": "https://linkedspace-staging.herokuapp.com/",
+            "type": "author",
+            "github": "",
+            "displayName": "admin"
+        },
+        "categories": [
+            "Cooking",
+            "Web"
+        ],
+        "count": 0,
+        "size": 10,
+        "comments": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da/posts/54162f714f1f4d1189e96e459c8c0fd1/comments/",
+        "published": "2021-12-01T20:15:43.410512Z",
+        "visibility": "PUBLIC",
+        "unlisted": false
+    },
+    {
+        "type": "post",
+        "title": "SECOND sample post",
+        "id": "https://linkedspace-staging.herokuapp.com/author/7d75c24f52c947c8addd442b8d5c6458/posts/d32c8f3e6cce4da49b4ca3c02b21eac2/",
+        "source": "https://linkedspace-staging.herokuapp.com/",
+        "origin": "https://linkedspace-staging.herokuapp.com/",
+        "description": "postman",
+        "contentType": "text/plain",
+        "content": "sample postman post",
+        "author": {
+            "id": "https://linkedspace-staging.herokuapp.com/author/7d75c24f52c947c8addd442b8d5c6458",
+            "url": "https://linkedspace-staging.herokuapp.com/author/7d75c24f52c947c8addd442b8d5c6458",
+            "host": "https://linkedspace-staging.herokuapp.com/",
+            "type": "author",
+            "github": "http://github.com/kricha7ds",
+            "displayName": "kath"
+        },
+        "categories": [
+            "Cooking",
+            "Web"
+        ],
+        "count": 0,
+        "size": 10,
+        "comments": "https://linkedspace-staging.herokuapp.com/author/7d75c24f52c947c8addd442b8d5c6458/posts/d32c8f3e6cce4da49b4ca3c02b21eac2/comments/",
+        "published": "2021-12-01T21:22:10.773335Z",
+        "visibility": "PUBLIC",
+        "unlisted": false
+    }
 ]
 ```
 
@@ -63,19 +122,22 @@ Create and submit a post on LinkedSpace.
 ### Sample Request Body
 ```
 {
+    "auth_pk": "7d0e8cc734a947b4a27efd231ba76621",
     "title": "Sample Post",
-    "description": "sample description",
+    "description": "Sample description",
     "categories": "WEB",
     "visibility": "PUBLIC",
+    "unlisted": False,
     "contentType": "text/markdown",
-    "text": "sample post body content",
-    "file": "(binary)",
+    "text": "Sample post body content",
+    "file": "(binary)"
 }
 ```
 
 ### Request Body Parameters
 | Parameter  | Required / optional | Description | Type | Default |
 |:---:|---|---|---|---|
+|Auth_pk| required | The pk of the author. | String |  |
 |Title| required | The Post's title. | String |  |
 |Description| optional | The Post's description. | String |  |
 |Categories| optional | The Post's categories. | String |  |
@@ -89,40 +151,123 @@ Create and submit a post on LinkedSpace.
 The following is a sample response from the `/api/posts/add_post/` endpoint:
 
 ```
-[
-    {
-        "type": "post",
-        "title": "Sample Post",
-        "id": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe/posts/d3fbe640c1b04686b79cc850664314ab",
-        "source": "a",
-        "origin": "s",
-        "description": "sample post",
-        "contentType": "markdown",
-        "content": "this is a sample post",
-        "author": {
-            "id": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe",
-            "url": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe",
-            "host": "http://127.0.0.1:8000/",
-            "type": "author",
-            "github": "http://github.com/sampleGit"
-        },
-        "categories": "",
-        "count": 0,
-        "size": 10,
-        "comments": "http://127.0.0.1:8000/author/34181c7e71b747cd83bcdb0f998dd6fe/posts/d3fbe640c1b04686b79cc850664314ab/comments",
-        "published": "2021-10-30T04:38:40.843513Z",
-        "visibility": "PUBLIC",
-        "unlisted": false
+{
+    "type": "post",
+    "title": "Sample Post",
+    "id": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621/posts/9fbb46d7bb05493d807c537992e9b0d4/",
+    "source": "https://linkedspace-staging.herokuapp.com/",
+    "origin": "https://linkedspace-staging.herokuapp.com/",
+    "description": "Sample description",
+    "contentType": "text/markdown",
+    "content": "Sample post body content",
+    "author": {
+        "id": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621",
+        "url": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621",
+        "host": "https://linkedspace-staging.herokuapp.com/",
+        "type": "author",
+        "github": "http://github.com/kingfxj",
+        "displayName": "team14"
     },
-    ...
-]
+    "categories": [
+        "WEB"
+    ],
+    "count": 0,
+    "size": 10,
+    "comments": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621/posts/9fbb46d7bb05493d807c537992e9b0d4/comments/",
+    "published": "2021-12-01T22:40:44.011869Z",
+    "visibility": "PUBLIC",
+    "unlisted": false
+}
 ```
 
 #### Important Response definitions/codes
 
-`201 Created` Post object created successfully.
+`202 Accepted` Post object created successfully.
+
+`400 Bad Request` The post is not created.
+
+`401 Unauthorized` The user does not have permission to perform this action.
 
 ## Get all Author posts
+### Endpoint
+**POST** `/api/posts/add_post/`
+
+Create and submit a post on LinkedSpace.
+
+### Request Header
+| Parameter  | Required / optional | Description | Type |
+|:---:|:---:|---|---|
+|-|- |-|- |
+
+### Sample Request Body
+```
+{
+    "auth_pk": "7d0e8cc734a947b4a27efd231ba76621",
+    "title": "Sample Post",
+    "description": "Sample description",
+    "categories": "WEB",
+    "visibility": "PUBLIC",
+    "unlisted": False,
+    "contentType": "text/markdown",
+    "text": "Sample post body content",
+    "file": "(binary)"
+}
+```
+
+### Request Body Parameters
+| Parameter  | Required / optional | Description | Type | Default |
+|:---:|---|---|---|---|
+|Auth_pk| required | The pk of the author. | String |  |
+|Title| required | The Post's title. | String |  |
+|Description| optional | The Post's description. | String |  |
+|Categories| optional | The Post's categories. | String |  |
+|Visibility| optional | The Post's visibility in My Stream. | String |  |
+|Unlisted| optional | Post's visibility, dependent on knowing the Post's ID. | Boolean | false |
+|Content Type| optional | The Post's content type. | String |  |
+|Text| optional | The Post's body content. | String |  |
+|File| optional | The uploaded file | base64 |  |
+
+### Sample Response
+The following is a sample response from the `/api/posts/add_post/` endpoint:
+
+```
+{
+    "type": "post",
+    "title": "Sample Post",
+    "id": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621/posts/9fbb46d7bb05493d807c537992e9b0d4/",
+    "source": "https://linkedspace-staging.herokuapp.com/",
+    "origin": "https://linkedspace-staging.herokuapp.com/",
+    "description": "Sample description",
+    "contentType": "text/markdown",
+    "content": "Sample post body content",
+    "author": {
+        "id": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621",
+        "url": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621",
+        "host": "https://linkedspace-staging.herokuapp.com/",
+        "type": "author",
+        "github": "http://github.com/kingfxj",
+        "displayName": "team14"
+    },
+    "categories": [
+        "WEB"
+    ],
+    "count": 0,
+    "size": 10,
+    "comments": "https://linkedspace-staging.herokuapp.com/author/7d0e8cc734a947b4a27efd231ba76621/posts/9fbb46d7bb05493d807c537992e9b0d4/comments/",
+    "published": "2021-12-01T22:40:44.011869Z",
+    "visibility": "PUBLIC",
+    "unlisted": false
+}
+```
+
+#### Important Response definitions/codes
+
+`202 Accepted` Post object created successfully.
+
+`400 Bad Request` The post is not created.
+
+`401 Unauthorized` The user does not have permission to perform this action.
+
 ## Get a specific Post
 ## Update a Post
 ## Delete a Post
