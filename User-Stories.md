@@ -27,7 +27,7 @@ As an author, there are user stories for **Posts**, **Content Sharing**, **Authe
 |2.04| As an author, when someone sends me a friends only-post I want to see the likes. | |
 |2.05| As an author, comments on friend posts are private only to me the original author. | |
 |2.06| As an author I should be able to browse the public posts of everyone. | |
-|2.07| As an author, I want to pull in my GitHub activity to my “stream”. | |
+|2.07| As an author, I want to pull in my GitHub activity to my “stream”. | Complete |
 |2.08| As an author, I want to post posts to my “stream”. | Complete |
 
 ### Authentication & Access
