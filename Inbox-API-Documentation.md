@@ -1,80 +1,132 @@
-API used to manage all aspects of an author account LinkedSpace. It offers endpoints so authors can view another author's account, or manage their own account.
+API used to manage the author's inbox. It offers endpoints so authors can  get, post to and/or  clear their inbox.
 
-## Retrieve Author profile
+## Get all items sent to the user's inbox 
 ### Endpoint
-**GET** `/api/author/{AUTHOR_ID}`
+**GET** `/api/author/{AUTHOR_ID}/inbox/`
 
-Retrieve an Author object.
+Retrieve an Author's inbox.
 
 ### Sample Request
 ```
-http --follow --timeout 3600 GET 'https://linkedspace-staging.herokuapp.com/api/author/e2dfce25ec0c4f14b5eb679681a01f5a/' \
- Authorization:'Basic c29jaWFsZGlzdHJpYnV0aW9uX3QxNDpjNDA0dDE0'
+http --auth socialdistribution_t14:c404t14 "https://linkedspace-staging.herokuapp.com/api/author/bcfbca48a80b410fbb09eb19f1db24c1/inbox/
 ```
 
 
 ### Sample Response
-The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
+The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` endpoint:
 
 ```
 {
-    "type": "author",
-    "id": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
-    "host": "https://linkedspace-staging.herokuapp.com/",
-    "url": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
-    "displayName": "test",
-    "github": "http://github.com/testgithub"
+    "author": "https://linkedspace-staging.herokuapp.com/author/bcfbca48a80b410fbb09eb19f1db24c1",
+    "items": [
+        {
+            "actor": {
+                "displayName": "admin",
+                "github": "",
+                "host": "https://linkedspace-staging.herokuapp.com/",
+                "id": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da",
+                "type": "author",
+                "url": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da"
+            },
+            "object": {
+                "displayName": "newuser",
+                "github": "http://github.com/newgithub",
+                "host": "https://linkedspace-staging.herokuapp.com/",
+                "id": "https://linkedspace-staging.herokuapp.com/author/bcfbca48a80b410fbb09eb19f1db24c1",
+                "type": "author",
+                "url": "https://linkedspace-staging.herokuapp.com/author/bcfbca48a80b410fbb09eb19f1db24c1"
+            },
+            "summary": "admin wants to follow newuser",
+            "type": "follow"
+        },
+        {
+            "actor": {
+                "displayName": "examplepearson",
+                "github": "http://github.com/examgh",
+                "host": "https://linkedspace-staging.herokuapp.com/",
+                "id": "https://linkedspace-staging.herokuapp.com/author/661df8cb8b2b4a729deed9bbaa140454",
+                "type": "author",
+                "url": "https://linkedspace-staging.herokuapp.com/author/661df8cb8b2b4a729deed9bbaa140454"
+            },
+            "object": {
+                "displayName": "newuser",
+                "github": "http://github.com/newgithub",
+                "host": "https://linkedspace-staging.herokuapp.com/",
+                "id": "https://linkedspace-staging.herokuapp.com/author/bcfbca48a80b410fbb09eb19f1db24c1",
+                "type": "author",
+                "url": "https://linkedspace-staging.herokuapp.com/author/bcfbca48a80b410fbb09eb19f1db24c1"
+            },
+            "summary": "examplepearson wants to follow newuser",
+            "type": "follow"
+        }
+    ],
+    "type": "inbox"
 }
 ```
 
 #### Important Response definitions/codes
-`200 OK` The Author object is successfully returned.
+`200 OK` The Inbox object is successfully returned.
 
-`404 Not Found` The Author object does not exist.
+`404 Not Found` The Inbox object does not exist.
 
-## Edit Author profile
+## Send a post, like or follow to the user's inbox
 ### Endpoint
-**POST** `/api/author/{AUTHOR_ID}`
+**POST** `/api/author/{AUTHOR_ID}/inbox/`
 
-Edit an Author's profile.
+Send a post to the user's inbox
 
 ### Sample Request
 ```
-POST /api/author/e2dfce25ec0c4f14b5eb679681a01f5a/ HTTP/1.1
-Host: linkedspace-staging.herokuapp.com
-Authorization: Basic c29jaWFsZGlzdHJpYnV0aW9uX3QxNDpjNDA0dDE0
-Content-Type: application/json
-Content-Length: 271
 
-{
-    "type": "author",
-    "id": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
-    "host": "https://linkedspace-staging.herokuapp.com/",
-    "url": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
-    "displayName": "test123",
-    "github": "http://github.com/testgithub"
-}
 
 ```
 
 
 ### Sample Response
-The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
+The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` endpoint:
 
 ```
-{
-    "type": "author",
-    "id": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
-    "host": "https://linkedspace-staging.herokuapp.com/",
-    "url": "https://linkedspace-staging.herokuapp.com/author/e2dfce25ec0c4f14b5eb679681a01f5a",
-    "displayName": "test123",
-    "github": "http://github.com/testgithub"
-}
+
+
+```
+
+Send a like to the user's inbox
+
+### Sample Request
+```
+
+
+```
+
+
+### Sample Response
+The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` endpoint:
+
+```
+
+
+```
+
+Send a follow to the user's inbox
+
+### Sample Request
+```
+
+
+```
+
+
+### Sample Response
+The following is a sample response from the `/api/author/{AUTHOR_ID}/inbox/` endpoint:
+
+```
+
+
 ```
 
 #### Important Response definitions/codes
-`200 OK` The Author object has been updated successfully.
+`200 OK` The Inbox object was successfully updated.
 
-`400 Bad Request` The Author object does not exist.
+`404 Bad Request` The Inbox object does not exist.
 
 `401 Unauthorized` The user does not have permission to perform this action.
