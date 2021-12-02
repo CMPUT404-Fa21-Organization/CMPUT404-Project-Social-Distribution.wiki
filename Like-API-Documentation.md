@@ -165,7 +165,7 @@ Retrieve likes from other users on author's comment
 
 ### Sample Request
 ```
-http --auth socialdistribution_t14:c404t14 "https://linkedspace-staging.herokuapp.com/api/author/c15560022f414b7ca964ae0b5c24bcce/posts/c58a5d89edcf439486ad5186d44ac71c/comments/052add513a6d4ae6a392c2bbac24f953/likes/"
+http "https://linkedspace-staging.herokuapp.com/api/author/c15560022f414b7ca964ae0b5c24bcce/posts/c58a5d89edcf439486ad5186d44ac71c/comments/052add513a6d4ae6a392c2bbac24f953/likes/"
 ```
 
 
