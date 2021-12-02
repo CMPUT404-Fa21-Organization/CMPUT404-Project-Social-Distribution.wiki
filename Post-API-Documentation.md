@@ -150,12 +150,12 @@ http POST 'https://linkedspace-staging.herokuapp.com/api/posts/' \
 |:---:|---|---|---|---|
 |Auth_pk| required | The pk of the author. | String |  |
 |Title| required | The Post's title. | String |  |
-|Description| optional | The Post's description. | String |  |
-|Categories| optional | The Post's categories. | String |  |
-|Visibility| optional | The Post's visibility in My Stream. | String |  |
-|Unlisted| optional | Post's visibility, dependent on knowing the Post's ID. | Boolean | false |
-|Content Type| optional | The Post's content type. | String |  |
-|Text| optional | The Post's body content. | String |  |
+|Description| required | The Post's description. | String |  |
+|Categories| required | The Post's categories. | String |  |
+|Visibility| required | The Post's visibility in My Stream. | String |  |
+|Unlisted| required | Post's visibility, dependent on knowing the Post's ID. | Boolean | false |
+|Content Type| required | The Post's content type. | String |  |
+|Text| required | The Post's body content. | String |  |
 |File| optional | The uploaded file | base64 |  |
 
 ### Sample Response
@@ -337,7 +337,7 @@ The following is a sample response from the `/api/posts/add_post/` endpoint:
 ### Endpoint
 **POST** `/api/posts/{POST_ID}/` or **POST** `/api/author/{AUTHOR_ID}/posts/{POST_ID}/`
 
-Create and submit a post on LinkedSpace.
+Update a post on LinkedSpace.
 
 ### Sample Request
 ```
@@ -368,13 +368,13 @@ http POST 'https://linkedspace-staging.herokuapp.com/api/posts/9fbb46d7bb05493d8
 ### Request Body Parameters
 | Parameter  | Required / optional | Description | Type | Default |
 |:---:|---|---|---|---|
-|Title| optional | The Post's title. | String |  |
-|Description| optional | The Post's description. | String |  |
-|Categories| optional | The Post's categories. | String |  |
-|Visibility| optional | The Post's visibility in My Stream. | String |  |
-|Unlisted| optional | Post's visibility, dependent on knowing the Post's ID. | Boolean | false |
-|Content Type| optional | The Post's content type. | String |  |
-|Text| optional | The Post's body content. | String |  |
+|Title| required | The Post's title. | String |  |
+|Description| required | The Post's description. | String |  |
+|Categories| required | The Post's categories. | String |  |
+|Visibility| required | The Post's visibility in My Stream. | String |  |
+|Unlisted| required | Post's visibility, dependent on knowing the Post's ID. | Boolean | false |
+|Content Type| required | The Post's content type. | String |  |
+|Text| required | The Post's body content. | String |  |
 |File| optional | The uploaded file | base64 |  |
 
 ### Sample Response
