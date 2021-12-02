@@ -165,7 +165,7 @@ Retrieve likes from other users on author's comment
 
 ### Sample Request
 ```
-
+http --auth socialdistribution_t14:c404t14 "https://linkedspace-staging.herokuapp.com/api/author/c15560022f414b7ca964ae0b5c24bcce/posts/c58a5d89edcf439486ad5186d44ac71c/comments/052add513a6d4ae6a392c2bbac24f953/likes/"
 ```
 
 
@@ -173,7 +173,35 @@ Retrieve likes from other users on author's comment
 The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMMENT_ID}/likes/` endpoint:
 
 ```
+HTTP/1.1 200 OK
+Allow: GET, OPTIONS
+Connection: keep-alive
+Content-Length: 698
+Content-Type: application/json
+Date: Thu, 02 Dec 2021 00:10:56 GMT
+Referrer-Policy: same-origin
+Server: gunicorn
+Vary: Accept, Cookie
+Via: 1.1 vegur
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
 
+[
+    {
+        "@context": "https://linkedspace-staging.herokuapp.com/author/c15560022f414b7ca964ae0b5c24bcce/posts/c58a5d89edcf439486ad5186d44ac71c/comments/052add513a6d4ae6a392c2bbac24f953",
+        "author": {
+            "displayName": "admin",
+            "github": "",
+            "host": "https://linkedspace-staging.herokuapp.com/",
+            "id": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da",
+            "type": "author",
+            "url": "https://linkedspace-staging.herokuapp.com/author/1dc01b3c22aa48d1a856885b1dbf51da"
+        },
+        "object": "https://linkedspace-staging.herokuapp.com/author/c15560022f414b7ca964ae0b5c24bcce/posts/c58a5d89edcf439486ad5186d44ac71c/comments/052add513a6d4ae6a392c2bbac24f953",
+        "summary": "admin liked Manu's comment",
+        "type": "like"
+    }
+]
 ```
 
 #### Important Response definitions/codes
