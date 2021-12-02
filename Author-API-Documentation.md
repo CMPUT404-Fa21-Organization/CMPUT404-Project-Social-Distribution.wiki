@@ -77,6 +77,6 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}` endpoint:
 #### Important Response definitions/codes
 `200 OK` The Author object has been updated successfully.
 
-`400 Bad Request` The Author object does not exist.
+`400 Bad Request` The update is not successful.
 
 `401 Unauthorized` The user does not have permission to perform this action.
