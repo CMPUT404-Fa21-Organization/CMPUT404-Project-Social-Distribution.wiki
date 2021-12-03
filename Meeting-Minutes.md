@@ -246,13 +246,11 @@
 ### Action items:
 * Email Zoe about demo video deadline
 * Grab screenshot of a foreign post once Frontend is complete (currently WIP)
-* Add button to profile to redirect to their stream
-* Add button to profile to Unfriend an Author
 * Get clarification on the definition of 'Unfriend'
 
 ### Individual Action items:
 * Katherine: sending Private or Friends Posts to Inbox and My Stream
-* Manu: followers API endpoint
+* Manu: followers API endpoint, implement Likes using AJAX
 * King: sending foreign comments
 * Belton: frontend view for foreign Posts
 * Poulomi: sending friend requests to remote authors, unfriending remote/local authors
