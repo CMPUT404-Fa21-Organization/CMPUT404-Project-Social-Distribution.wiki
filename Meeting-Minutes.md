@@ -232,4 +232,33 @@
 
 </details>
 
+<details>
+  <summary> December 3, 2021 </summary>
+<br>
+
+* _Location & Time: Google Meet, 2:00PM - 3:00PM MST_
+* _Attendance: Belton, King, Poulomi, Katherine_
+
+### Summary:
+* Discuss progress since last meeting
+
+
+### Action items:
+* Email Zoe about demo video deadline
+* Grab screenshot of a foreign post once Frontend is complete (currently WIP)
+* Add button to profile to redirect to their stream
+* Add button to profile to Unfriend an Author
+* Get clarification on the definition of 'Unfriend'
+
+### Individual Action items:
+* Katherine: sending Private or Friends Posts to Inbox and My Stream
+* Manu: followers API endpoint
+* King: sending foreign comments
+* Belton: frontend view for foreign Posts
+* Poulomi: sending friend requests to remote authors, unfriending remote/local authors
+* Brandon: frontend Testing
+* Everyone: pull from deploy branch when creating new branches
+
+</details>
+
 # TA Meetings
