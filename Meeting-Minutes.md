@@ -254,7 +254,7 @@
 * King: sending foreign comments
 * Belton: frontend view for foreign Posts
 * Poulomi: sending friend requests to remote authors, unfriending remote/local authors
-* Brandon: frontend Testing
+* Brandon: implement sharing/re-sharing functionality for Posts
 * Everyone: pull from deploy branch when creating new branches
 
 </details>
