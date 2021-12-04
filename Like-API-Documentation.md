@@ -102,7 +102,7 @@ The following is a sample response from the `/api/author/{AUTHOR_ID}/liked/` end
 
 ## Get likes from other users on user's post
 ### Endpoint
-**GET** `/api/posts/{POST_ID}/likes/`
+**GET** `/api/author/{AUTHOR_ID}/posts/{POST_ID}/likes/`
 
 Retrieve likes from other users on author's post
 
@@ -159,7 +159,7 @@ X-Frame-Options: DENY
 
 ## Get likes on user's comment 
 ### Endpoint
-**GET** `/api/posts/{POST_ID}/comments/{COMMENT_ID}/likes/`
+**GET** `/api/author/{AUTHOR_ID}/posts/{POST_ID}/comments/{COMMENT_ID}/likes/`
 
 Retrieve likes from other users on author's comment
 
