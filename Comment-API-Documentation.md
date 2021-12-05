@@ -126,7 +126,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 | Parameter  | Required / optional | Description | Type | Default |
 |:---:|---|---|---|---|
 |Post_pk| required | The POST_ID of the post that you want to comment on | String |  |
-|auth_pk| required | The AUTH_ID of the user making the comment | String |  |
+|auth_pk| required | The author's url, ex.http://yoursite/author/{auth_ID} | String |  |
 |Content Type| optional | The Post's content type. | String |  |
 |Text| optional | The comment's body content. | String |  |
 |File| optional | The uploaded file | base64 |  |
