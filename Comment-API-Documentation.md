@@ -128,8 +128,9 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 |Post_pk| required | The POST_ID of the post that you want to comment on | String |  |
 |auth_pk| required | The author's url, ex.http://yoursite/author/{auth_ID} | String |  |
 |Content Type| required | The Post's content type. | String |  |
-|Text| optional | The comment's body content. | String |  |
-|File| optional | The uploaded file | base64 |  |
+|text| optional | The comment's body content. | String |  |
+|file| optional | The uploaded file | base64 |  |
+** Chose either text or file
 
 ### Sample Request Body
 ```
