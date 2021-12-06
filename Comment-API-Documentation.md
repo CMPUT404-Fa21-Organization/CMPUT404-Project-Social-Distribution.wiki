@@ -131,6 +131,11 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 |text| optional | The comment's body content. | String |  |
 |file| optional | The uploaded file | base64 |  |
 ###
+** ContentType as follows:
+-text/plain
+-image/png
+-imge/jpeg
+-plain/markdown
 ** Chose either text or file
 
 ### Sample Request Body
