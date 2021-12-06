@@ -130,6 +130,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 |Content Type| required | The Post's content type. | String |  |
 |text| optional | The comment's body content. | String |  |
 |file| optional | The uploaded file | base64 |  |
+###
 ** Chose either text or file
 
 ### Sample Request Body
