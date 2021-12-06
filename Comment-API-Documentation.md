@@ -135,7 +135,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments/{COMM
 -text/plain
 -image/png
 -imge/jpeg
--plain/markdown
+-text/markdown
 ** Chose either text or file
 
 ### Sample Request Body
