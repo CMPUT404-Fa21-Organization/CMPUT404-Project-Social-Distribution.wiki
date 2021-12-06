@@ -2,7 +2,7 @@ API used to manage all aspects of a Comments on LinkedSpace. It offers endpoints
 
 ## Get all comments of a Post
 ### Endpoint
-** GET ** '/api/posts/{POST_ID}/comments'
+** GET ** '/api/posts/{POST_ID}/comments/'
 
 Get all Comments of a Post on LinkedSpace.
 
@@ -83,7 +83,7 @@ The following is a sample response from the `/api/posts/{POST_ID}/comments` endp
 
 ## Get specific comments of a Post
 ### Endpoint
-** GET** '/api/posts/{POST_ID}/comments/{COMMENT_ID}`
+** GET** '/api/posts/{POST_ID}/comments/{COMMENT_ID}/`
 
 ### Request Header
 | Parameter  | Required / optional | Description | Type |
